@@ -1,0 +1,13 @@
+{
+  "name": "yt-dlp-extract-audio-ui",
+  "version": "1.0.0",
+  "description": "YouTube Audio Extractor web interface using yt-dlp",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
